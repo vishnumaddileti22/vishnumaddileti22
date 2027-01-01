@@ -1,99 +1,39 @@
+ <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Maddileti%20Vishnu&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Maddileti Vishnu" />
 
-\<h1 align="center">Hi 👋, I'm Vishnu Maddileti\</h1> \<h3 align="center">Software Developer | Cloud Computing Enthusiast | AI Explorer\</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Turning+ideas+into+working+projects" alt="Typing introduction" />
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Cloud+Computing+Enthusiast;Exploring+Generative+AI;Building+Scalable+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;Cloud+Computing+Enthusiast;Exploring+Generative+AI;Building+Scalable+Applications)" alt="Typing SVG" /> \</p>
+</div>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=vishnu1771-m&label=Profile%20Views&color=00d9ff&style=flat](https://komarev.com/ghpvc/?username=vishnu1771-m\&label=Profile%20Views\&color=00d9ff\&style=flat)" alt="Profile views" /> \</p>
+## ✨ About Me
 
----
+I enjoy building practical applications, from full-stack web apps to dashboards that make data easier to understand.
 
-### 🚀 About Me
+## 🛠️ Tech Stack
 
-- 🎓 B.Tech Computer Science Engineering – Cloud Computing.
-- 💻 Passionate about Software Development and Cloud Technologies.
-- ☁️ Exploring AWS, Docker, Virtualization and Cloud Infrastructure.
-- 🤖 Interested in Generative AI, LLM Integration and Automation.
-- 🌱 Continuously learning Data Structures, Algorithms and System Design.
-- 🎯 Focused on building scalable, efficient and real-world applications.
-- 🤝 Open to collaborating on innovative projects.
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
 
----
+## 🚀 Featured Projects
 
-### 🛠️ Tech Stack
+| Project | Description |
+|---|---|
+| 📋 [**Project Management System**](https://github.com/vishnumaddileti22/Project-Management-System) | Full-stack project management system built with React, Node.js, Express and MongoDB |
+| 🎤 [**AI Mock Interview**](https://github.com/vishnumaddileti22/Ai-Mock-Interview) | A project for practising interviews with the help of AI |
+| 📊 [**Amazon Sales Dashboard**](https://github.com/vishnumaddileti22/Amazon-Sales-Dashboard) | A dashboard for exploring Amazon sales data |
 
-**Programming Languages**
+<div align="center">
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js](https://skillicons.dev/icons?i=c,cpp,java,python,js)" />
-\</p>
+### 🤝 Let's Connect
 
-**Frontend Development**
+<a href="https://github.com/vishnumaddileti22"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,react,vite](https://skillicons.dev/icons?i=html,css,react,vite)" />
-\</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="" />
 
-**Backend Development & Database**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=nodejs,express,mysql](https://skillicons.dev/icons?i=nodejs,express,mysql)" />
-\</p>
-
-**Cloud, DevOps & Tools**
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode)" />
-\</p>
-
-**Other Technologies**
-
-- REST APIs
-- Generative AI & LLM Integration
-- Speech Recognition & Text-to-Speech
-- n8n Automation
-- VirtualBox & Apache CloudStack
-
----
-
-### 💼 Featured Projects
-
-| Project                      | Description                                        | Technologies          |
-| ---------------------------- | -------------------------------------------------- | --------------------- |
-| Smart Task Management System | Task and project management application            | React, Node.js, MySQL |
-| AI Mock Interview Platform   | AI-powered interview preparation                   | AI, JavaScript        |
-| Fake News Checker            | Application for checking news credibility          | Python                |
-| Shivani Tailoring Website    | Business website for tailoring and travel services | Web Technologies      |
-
----
-
-### 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=vishnu1771-m&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=vishnu1771-m\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu1771-m&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vishnu1771-m\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=vishnu1771-m&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vishnu1771-m\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-### 🐍 Contribution Activity
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/vishnu1771-m/vishnu1771-m/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/vishnu1771-m/vishnu1771-m/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
-\</p>
-
----
-
-### 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/vishnu1771-m](https://github.com/vishnu1771-m)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/vishnu-maddileti-621a78283/](https://www.linkedin.com/in/vishnu-maddileti-621a78283/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   \<b>💡 Code. Create. Innovate. Repeat.\</b> \</p>
-
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+</div>
