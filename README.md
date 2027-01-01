@@ -6,27 +6,50 @@
 
 </div>
 
+<div align="center">
+
 ## ✨ About Me
 
-I enjoy building practical applications, from full-stack web apps to dashboards that make data easier to understand.
+I enjoy building practical applications, from full-stack web apps<br/>to dashboards that make data easier to understand.
+
+<img src="https://komarev.com/ghpvc/?username=vishnumaddileti22&color=2c5364&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 ## 🛠️ Tech Stack
 
-<p>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,git,github,vscode" alt="JavaScript, React, Node.js, Express, MongoDB, Git, GitHub, VS Code" />
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 📋 [**Project Management System**](https://github.com/vishnumaddileti22/Project-Management-System) | Full-stack project management system built with React, Node.js, Express and MongoDB |
-| 🎤 [**AI Mock Interview**](https://github.com/vishnumaddileti22/Ai-Mock-Interview) | A project for practising interviews with the help of AI |
-| 📊 [**Amazon Sales Dashboard**](https://github.com/vishnumaddileti22/Amazon-Sales-Dashboard) | A dashboard for exploring Amazon sales data |
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>📋<br/>Project Management</h3>
+<p>A full-stack system for managing projects.</p>
+<p><code>React</code> <code>Node.js</code> <code>MongoDB</code></p>
+<a href="https://github.com/vishnumaddileti22/Project-Management-System"><img src="https://img.shields.io/badge/View_Project-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="View Project Management" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎤<br/>AI Mock Interview</h3>
+<p>Practise interviews with the help of AI.</p>
+<p><code>AI</code> <code>Interview Prep</code></p>
+<a href="https://github.com/vishnumaddileti22/Ai-Mock-Interview"><img src="https://img.shields.io/badge/View_Project-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="View AI Mock Interview" /></a>
+</td>
+<td width="33%" align="center" valign="top">
+<h3>📊<br/>Amazon Sales</h3>
+<p>A dashboard for exploring sales data.</p>
+<p><code>Dashboard</code> <code>Data</code></p>
+<a href="https://github.com/vishnumaddileti22/Amazon-Sales-Dashboard"><img src="https://img.shields.io/badge/View_Project-2c5364?style=for-the-badge&logo=github&logoColor=white" alt="View Amazon Sales" /></a>
+</td>
+</tr>
+</table>
+
+## 📈 GitHub Activity
+
+<img src="https://streak-stats.demolab.com?user=vishnumaddileti22&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnumaddileti22&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+
+</div>
 
 <div align="center">
 
